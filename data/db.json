@@ -1,0 +1,27 @@
+{
+  "students": [],
+  "attendance": {},
+  "fees": {},
+  "users": [],
+  "branches": [],
+  "logs": [
+    {
+      "id": "log-init",
+      "user": "System",
+      "action": "Nidaamka Hirgelintiisa",
+      "timestamp": "2026-06-10T16:00:00.000Z",
+      "details": "Nidaamka maareynta dugsiga oo si guul leh u hawlgalay dharbaaxada koowaad."
+    }
+  ],
+  "settings": {
+    "schoolName": "",
+    "currency": "USD",
+    "feeAmount": 50,
+    "attendanceRules": "Strict Attendance",
+    "systemTheme": "light",
+    "academicYear": "2026/2027",
+    "allowSelfRegistration": false,
+    "backupInterval": "manual",
+    "isSetupCompleted": false
+  }
+}

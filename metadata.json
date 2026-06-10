@@ -1,0 +1,6 @@
+{
+  "name": "Dugsiga Manager Pro 2026",
+  "description": "Enterprise-grade Full-Stack Somali School Management System for students, attendance, fees, and tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
